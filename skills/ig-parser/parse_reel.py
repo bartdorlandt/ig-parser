@@ -24,7 +24,7 @@ def main():
 
     out = Path(args.keep) if args.keep else Path(tempfile.mkdtemp(prefix="reel-"))
     out.mkdir(parents=True, exist_ok=True)
-    opts = {"outtmpl": str(out / "%(id)s.%(ext)s"), "quiet": True, "no_warnings": True}
+    opts = {"outtmpl": str(out / "%(id)s.%(ext)s"), "quiet": True, "no_warnings": True, "noprogress": True}
     if args.cookies_from_browser:
         opts["cookiesfrombrowser"] = (args.cookies_from_browser,)
 
